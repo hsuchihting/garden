@@ -42,7 +42,7 @@ python -m http.server 8000 --directory dist
 
 ## 發布
 
-網站檔案位於 `dist/`。首次發布前，請先到 repo 的 **Settings → Pages → Build and deployment**，將來源設為 **GitHub Actions**。完成設定後，推送到 `main` 分支時 GitHub Actions 會自動發布；也可在 Actions 頁面手動執行部署工作流程。
+網站檔案位於 `dist/`。推送到 `main` 分支時，GitHub Actions 會自動發布；也可在 Actions 頁面手動執行部署工作流程。
 
 ## 授權
 
