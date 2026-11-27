@@ -4,9 +4,7 @@
 
 ## 線上預覽
 
-[開啟單字花園預覽](https://little-spelling-garden-tj24.test-tcp-8934.chatgpt.site)
-
-目前預覽網站僅限網站擁有者存取。
+[開啟 GitHub Pages 預覽](https://hsuchihting.github.io/garden/)
 
 ## 開始遊戲
 
@@ -24,6 +22,8 @@
 
 ```text
 .
+├── .github/workflows/
+│   └── deploy-pages.yml  # 自動發布到 GitHub Pages
 ├── .openai/hosting.json  # 靜態網站發布設定
 ├── dist/
 │   └── index.html        # 遊戲網頁（包含圖片與題庫資料）
@@ -42,7 +42,7 @@ python -m http.server 8000 --directory dist
 
 ## 發布
 
-網站檔案位於 `dist/`，可部署到任何支援靜態網站的主機。若使用 GitHub Pages，請將發布來源設為 `main` 分支的 `/dist` 目錄。
+網站檔案位於 `dist/`。推送到 `main` 分支時，GitHub Actions 會自動發布到 [GitHub Pages](https://hsuchihting.github.io/garden/)；也可在 Actions 頁面手動執行部署工作流程。
 
 ## 授權
 
